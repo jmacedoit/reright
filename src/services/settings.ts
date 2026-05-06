@@ -21,6 +21,7 @@ export type Settings = {
   };
   autostart: boolean;
   ergonomicMode: boolean;
+  launchMinimized: boolean;
 };
 
 /*
@@ -86,7 +87,8 @@ const defaultSettings: Settings = {
     apiKey: ""
   },
   autostart: true,
-  ergonomicMode: false
+  ergonomicMode: false,
+  launchMinimized: false
 };
 
 /*

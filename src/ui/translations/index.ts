@@ -117,6 +117,10 @@ const translations = {
               permissionsMessage:
                 "To enable ergonomic mode, Reright needs accessibility permissions to simulate keyboard shortcuts. Please grant access in System Settings, then restart the app.",
               permissionsButton: "Open System Settings"
+            },
+            launchMinimized: {
+              title: "Launch minimized",
+              hint: "Start Reright minimized to the tray without showing the main window"
             }
           }
         },

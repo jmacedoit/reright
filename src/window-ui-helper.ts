@@ -25,8 +25,9 @@ export class WindowUiHelper {
     this.operationsService = operationsService;
   }
 
-  async initializeWindow(t: (key: string) => string) {
+  async initializeWindow(t: (key: string) => string, launchMinimized = false) {
     this.t = t;
+    void launchMinimized; // handled in Rust setup before window renders
     this.tray = await TrayIcon.new({
       icon: await resolveResource(trayIconResource),
       menuOnLeftClick: true

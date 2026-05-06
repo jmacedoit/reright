@@ -184,10 +184,13 @@ function App() {
     let settingsListenerReference: (() => void) | undefined;
 
     async function initialize() {
-      await windowUiHelper.initializeWindow(t);
       const justLoadedSettings = await settingsService.loadSettings();
 
       setLoadedSettings(justLoadedSettings);
+      await windowUiHelper.initializeWindow(
+        t,
+        justLoadedSettings.launchMinimized ?? false
+      );
       settingsListenerReference = await settingsService.addUpdateListener(
         (updatedSettings) => {
           setLoadedSettings((prevSettings) => {
