@@ -35,7 +35,7 @@ read -p "Commit and push branch $BRANCH? (y/n) " -n 1 -r
 echo ""
 
 if [[ $REPLY =~ ^[Yy]$ ]]; then
-  git add src-tauri/tauri.conf.json package.json src-tauri/Cargo.toml
+  git add src-tauri/tauri.conf.json package.json package-lock.json src-tauri/Cargo.toml
   git commit -m "Bump version to $VERSION"
   git push -u origin "$BRANCH"
 
